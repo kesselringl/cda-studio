@@ -1,18 +1,28 @@
 <!doctype html>
 <html lang="de"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>CDA Studio</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="studio-192.png"><link rel="apple-touch-icon" href="studio-180.png">
 <meta name="theme-color" content="#0E1510">
-<style>html,body{margin:0;height:100%;background:#0E1510}iframe{border:0;display:block;width:100%;height:100%}</style>
-</head><body>
-<!-- Eigene App-Hülle fürs Grafik-Studio. Nach dem Umzug der Homepage nur diese Adresse ändern. -->
-<iframe id="s" title="CDA Grafik-Studio" allow="clipboard-write; web-share; fullscreen"></iframe>
-<script>
-var STUDIO='https://cda-ev.eu/grafik-studio.html';
-// immer die neueste Version laden (GitHub Pages speichert Seiten sonst bis zu 10 Minuten zwischen)
-var q=location.search?location.search+'&':'?';document.getElementById('s').src=STUDIO+q+'v='+Date.now()+location.hash;
-</script>
-</body></html>
+<style>html,body{margin:0;min-height:100%;background:#0E1510;color:#EEF2EC;font:16px/1.5 -apple-system,system-ui,Arial,sans-serif}
+main{max-width:520px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top)) 20px 40px}
+img{width:72px;height:72px;border-radius:16px}h1{font-size:26px;line-height:1.15;margin:16px 0 8px}p{color:#C9D6CD;margin:0 0 14px}
+ol{padding-left:1.3em;margin:0 0 22px}li{margin:0 0 10px}b{color:#fff}
+a.btn{display:block;text-align:center;background:#0CA12D;color:#fff;font-weight:800;text-decoration:none;border-radius:14px;padding:15px;font-size:17px}
+.k{display:inline-block;border:1px solid #3a463d;border-radius:6px;padding:0 6px;background:#18231b;white-space:nowrap}</style>
+</head><body><main>
+<!-- Die alte Hülle hat das Studio in einem iframe von einer anderen Adresse geladen. iPhones löschen die Anmeldung in so einem iframe beim Schließen –
+     deshalb wird das Studio jetzt direkt von cda-ev.eu installiert. -->
+<img src="studio-192.png" alt="">
+<h1>Das Studio ist umgezogen – bitte einmal neu installieren</h1>
+<p>Damit „Angemeldet bleiben“ funktioniert, muss die App direkt von <b>cda-ev.eu</b> kommen. Das dauert 30 Sekunden:</p>
+<ol>
+<li>Unten auf <b>„Studio in Safari öffnen“</b> tippen.</li>
+<li>In Safari auf <span class="k">Teilen</span> tippen und <span class="k">Zum Home-Bildschirm</span> wählen.</li>
+<li>Die neue App öffnen, einmal mit Haken bei <b>„Angemeldet bleiben“</b> anmelden – fertig.</li>
+<li>Dieses alte Symbol vom Home-Bildschirm löschen (lange drücken → App entfernen).</li>
+</ol>
+<a class="btn" href="https://cda-ev.eu/grafik-studio.html" target="_blank" rel="noopener">Studio in Safari öffnen</a>
+</main></body></html>
